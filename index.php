@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <tit  <title>Random2 | Random Photo Displayer</title>
+  <title>Random2 | Random Photo Displayer</title>
   <meta name="description" content="Explore Random2, a random photo displayer that showcases a variety of photos in a visually engaging way.">
   <link rel="stylesheet" href="random2.css">
 </head>
