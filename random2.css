@@ -35,17 +35,19 @@ img {
   object-fit: cover;
   border-radius: 8px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  /* scale: random(0.5, 1); */
 }
 
-/* @keyframes scroller {
+@keyframes scroller {
   0%,
   100% {
-    opacity: 0.5;
-    scale: 0.5;
+    opacity: 0.2;
+    scale: 0.2;
+    /* scale: random(0.5, 1); */
   }
   35%,
   65% {
     opacity: 1;
     scale: 1;
   }
-} */
+}

@@ -4,16 +4,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <tit  <title>OverScroller | Auto-Scrolling Photo Carousel Demo</title>
-  <meta name="description" content="Explore OverScroller, a photo carousel that reverses at each end and brings the center photo into focus with changes in size, opacity, and color.">
-  <script src="ovscroll.js" defer></script>
-  <link rel="stylesheet" href="ovscroll.css">
+  <tit  <title>Random2 | Random Photo Displayer</title>
+  <meta name="description" content="Explore Random2, a random photo displayer that showcases a variety of images in a visually engaging way.">
+  <link rel="stylesheet" href="random2.css">
 </head>
 
 <body>
   <main>
-    <h1>OverScroller photo carousel</h1>
-    <p>Watch the photos scroll back and forth. Each photo becomes larger and more colorful as it moves toward the center.</p>
+    <h1>Random2 Photo Displayer</h1>
+    <p>Watch a variety of photos displayed randomly. Each photo is showcased in a visually engaging way.</p>
     <section class="overflow-scroller" aria-label="Photo carousel demo">
       <!-- Sample avatars are decorative. Add descriptive alt text when using meaningful photos. -->
       <img src="https://i.pravatar.cc/410?img=1" alt="" width="410" height="410" />
