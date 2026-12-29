@@ -3,51 +3,37 @@
   --progress-bar: auto; /* auto shows the scrollbar when needed, none hides it */
 
   display: grid;
+  padding: 1rem;
+  padding-top: 3rem;
   gap: 1rem;
   grid-auto-flow: column;
   grid-auto-columns: var(--photo-size);
   overflow-x: auto;
-  scrollbar-width: var(--progress-bar);
-
-  scroll-snap-type: x mandatory;
-
-  & > * {
-    scroll-snap-align: center;
-    animation: scroller linear both;
-    animation-timeline: view(x);
-  }
 }
 
-.overflow-scroller.auto-scroll-active {
-  scroll-snap-type: none;
+.image {
+  display: block;
+  position: relative;
+  rotate: random(-5deg, 5deg);
 }
 
-.overflow-scroller.auto-scroll-active > * {
-  animation: none;
-  transform-origin: center center;
-  will-change: transform, opacity, filter;
-}
-
-img {
+.image img {
   display: block;
   width: 100%;
   height: auto;
   object-fit: cover;
   border-radius: 8px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  /* scale: random(0.5, 1); */
 }
 
-@keyframes scroller {
-  0%,
-  100% {
-    opacity: 0.2;
-    scale: 0.2;
-    /* scale: random(0.5, 1); */
-  }
-  35%,
-  65% {
-    opacity: 1;
-    scale: 1;
-  }
+.image::before {
+  position: absolute;
+  top: -15px;
+  left: calc(50% - 50px);
+  z-index: 1;
+  content: "sdfsdf";
+  width: 100px;
+  height: 30px;
+  background: hsla(0, 93%, 49%, 0.8);
+  translate: random(-150%, 150%);
 }
