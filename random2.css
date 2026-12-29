@@ -16,6 +16,7 @@
   position: relative;
   rotate: random(-2deg, 2deg);
   border: 2px solid #4a4035;
+  border-radius: 8px;
 }
 
 .photo img {
