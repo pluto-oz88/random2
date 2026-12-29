@@ -14,7 +14,7 @@
 .photo {
   display: block;
   position: relative;
-  rotate: random(-5deg, 5deg);
+  rotate: random(-2deg, 2deg);
   border: 2px solid #4a4035;
 }
 
@@ -51,6 +51,6 @@ p.photo-date {
 }
 
 p.photo-date {
-  margin: 0.2rem 0.2rem .20rem 0;
+  margin: 0.2rem 0.2rem 0.2rem 0;
   text-align: right;
 }

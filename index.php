@@ -12,7 +12,7 @@
 <body>
   <main>
     <h1>Random2 Photo Displayer</h1>
-    <p>Watch a variety of photos displayed randomly. Each photo is showcased in a visually engaging way.</p>
+    <p>Photos displayed randomly and stuck with tape to the wall. Each photo also has text and date information.</p>
     <section class="overflow-scroller" aria-label="Photo carousel demo">
       <!-- Sample avatars are decorative. Add descriptive alt text when using meaningful photos. -->
       <span class="photo">
