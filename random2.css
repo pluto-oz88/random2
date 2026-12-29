@@ -11,13 +11,13 @@
   overflow-x: auto;
 }
 
-.image {
+.photo {
   display: block;
   position: relative;
   rotate: random(-5deg, 5deg);
 }
 
-.image img {
+.photo img {
   display: block;
   width: 100%;
   height: auto;
@@ -26,14 +26,15 @@
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
-.image::before {
+.photo::before {
   position: absolute;
   top: -15px;
   left: calc(50% - 50px);
   z-index: 1;
-  content: "sdfsdf";
+  content: "";
   width: 100px;
   height: 30px;
-  background: hsla(0, 93%, 49%, 0.8);
-  translate: random(-150%, 150%);
+  background: hsla(0, 23%, 19%, 0.2);
+  translate: random(--tape element-scoped, -150%, 150%, 150%);
+  rotate: random(--tape  element-scoped, -10deg, 10deg);
 }
